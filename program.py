@@ -1,5 +1,5 @@
 def my_superfunction():
-    print('Hello, world!')
+    print('Hello, friends!')
 
 def main():
     my_superfunction()
